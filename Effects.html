@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A friendly, self-guided look at climate change impacts around the world and in the UK, with quick definitions and questions to check your understanding.">
+    <title>Climate impacts, explained | Think and Grow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <a class="brand" href="Home page.html" aria-label="Think and Grow home"><span class="brand-mark">T<span>&</span>G</span><span>Think <em>and</em> Grow</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="Home page.html">Home</a><a href="Causes.html">The causes</a><a class="active" aria-current="page" href="Effects.html">The impacts</a><a href="Solutions.html">What helps</a><a href="Videos.html">Explore</a><a href="Interactive Components.html">Quiz</a>
+        </nav>
+    </header>
+    <details class="accessibility-settings">
+        <summary><span aria-hidden="true">⚙</span> Display options</summary>
+        <div class="accessibility-options">
+            <p class="eyebrow">Make this page work for you</p>
+            <label><input id="larger-text-toggle" type="checkbox"> Larger text</label>
+            <label><input id="high-contrast-toggle" type="checkbox"> Higher contrast</label>
+            <label><input id="reduced-motion-toggle" type="checkbox"> Reduce animation</label>
+            <p class="accessibility-note">Your device's reduced-motion setting is always respected.</p>
+        </div>
+    </details>
+    <div class="reading-progress" id="reading-progress" role="progressbar" aria-label="Page reading progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" aria-valuetext="0 percent of this page read" hidden><span id="reading-progress-fill"></span></div>
+    <main id="main-content">
+        <section class="page-hero page-hero-peach"><div class="page-hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span> Let's figure this out together</p><h1>What changes<br><span>when Earth warms?</span></h1><p>Climate change is about more than hotter days. Take a quick tour of what's changing, why it matters, and what it could mean here in the UK.</p><div class="hero-actions"><a class="button button-dark ripple-hero-button" href="#ripple-lab">Jump into the Ripple Lab <span aria-hidden="true">↓</span></a><a class="text-link" href="#daily-fact">See today's fact <span aria-hidden="true">→</span></a></div></div><figure class="page-hero-art hero-art-effects"><img src="images/heat.jpg" alt="A road winding through a dry, sunlit landscape."><figcaption><span>LOOK CLOSER</span><strong>Every change<br>creates a ripple.</strong></figcaption></figure></section>
+        <nav class="page-jump" aria-label="Explore this page">
+            <span>Pick a starting point</span>
+            <a href="#quick-summary">The short version</a>
+            <a href="#world-impacts">What's changing?</a>
+            <a href="#ripple-lab">Interactive Ripple Lab</a>
+            <a href="#uk-climate">The UK</a>
+            <a href="#check-yourself">Quick check</a>
+        </nav>
+        <section class="learning-guide" aria-label="How to use this guide">
+            <div class="guide-heading"><p class="eyebrow">Your self-guided tour</p><p>Take it at your own pace. Skip to a section, explore the buttons, or just read through.</p></div>
+            <ol>
+                <li><a href="#quick-summary"><span>01</span><strong>Get the big picture</strong><b aria-hidden="true">→</b></a></li>
+                <li><a href="#ripple-lab"><span>02</span><strong>Explore a ripple</strong><b aria-hidden="true">→</b></a></li>
+                <li><a href="#check-yourself"><span>03</span><strong>Check what stuck</strong><b aria-hidden="true">→</b></a></li>
+            </ol>
+            <span class="guide-time">About 5 minutes</span>
+        </section>
+        <section class="impact-summary" id="quick-summary" aria-labelledby="summary-heading">
+            <div class="summary-copy"><p class="eyebrow">First, the big picture</p><h2 id="summary-heading">The short version</h2><p>Earth's climate is warming, and that sets off a chain reaction. It can change weather patterns, raise sea levels, put pressure on wildlife, and affect people's health and homes.</p><p>It doesn't mean every hot day or storm is caused by climate change. It means the odds and the risks are shifting over time.</p></div>
+            <aside class="summary-stat"><strong>~1.1°C</strong><p>warmer on average in 2011–2020 than in 1850–1900, across the whole planet.</p><span><a href="https://www.ipcc.ch/" target="_blank" rel="noopener noreferrer">IPCC global estimate</a>; a global average, not every place's temperature.</span></aside>
+        </section>
+        <section class="daily-fact" id="daily-fact" aria-labelledby="daily-fact-heading">
+            <div class="daily-fact-card">
+                <div class="daily-fact-top"><span class="fact-spark" aria-hidden="true">✦</span><div><p class="eyebrow">A little something to remember</p><h2 id="daily-fact-heading">Your climate fact for today</h2></div></div>
+                <p class="daily-fact-date" id="daily-fact-date">One new pick each day, plus six more to browse.</p>
+                <p class="daily-fact-text" id="daily-fact-text" aria-live="polite" aria-atomic="true">Earth's oceans absorb most of the extra heat building up in the climate system.</p>
+                <p class="daily-fact-source">Source: <a id="daily-fact-source" href="https://www.ipcc.ch/" target="_blank" rel="noopener noreferrer">IPCC climate science</a></p>
+                <div class="daily-fact-actions" id="daily-fact-actions" hidden>
+                    <span id="daily-fact-count">Today's pick · 1 of 7</span>
+                    <div><button id="today-fact" class="fact-button fact-button-quiet" type="button" hidden>Back to today's fact</button><button id="next-fact" class="fact-button" type="button" aria-label="Show another climate fact">Another fact <span aria-hidden="true">→</span></button></div>
+                </div>
+            </div>
+        </section>
+        <section class="section-block" id="world-impacts" aria-labelledby="world-impacts-heading"><div class="section-heading"><p class="eyebrow">The ripple effects</p><h2 id="world-impacts-heading">It's not just about the weather.</h2><p>Air, oceans, land, wildlife and people are all connected. Choose a card to get a little extra fact—no studying required.</p></div>
+            <div class="impact-list">
+                <article class="impact-item">
+                    <div class="impact-photo"><img src="images/heat.jpg" alt="A road through a sunlit, dry rocky landscape." loading="lazy"><span class="impact-tag">HEAT & WEATHER</span></div>
+                    <div class="impact-body"><div class="impact-symbol" aria-hidden="true">☀</div><div><h3>Hotter days and heavier rain</h3><p>Think about a really hot school day. Heatwaves are becoming more frequent and intense in many places, and a warmer atmosphere can make some downpours heavier.</p></div></div>
+                </article>
+                <article class="impact-item">
+                    <div class="impact-photo"><img src="images/ocean.jpg" alt="Gentle waves moving across the open ocean." loading="lazy"><span class="impact-tag">OCEANS & COASTS</span></div>
+                    <div class="impact-body"><div class="impact-symbol" aria-hidden="true">〰</div><div><h3>Warmer oceans and rising seas</h3><p>Oceans absorb much of Earth's extra heat. As seawater warms it expands, while melting land ice adds water—putting more pressure on coastal places we live, visit and love.</p></div></div>
+                </article>
+                <article class="impact-item">
+                    <div class="impact-photo"><img src="images/forest.jpg" alt="A misty forest with sunlight filtering between the trees." loading="lazy"><span class="impact-tag">WILDLIFE & NATURE</span></div>
+                    <div class="impact-body"><div class="impact-symbol" aria-hidden="true">✿</div><div><h3>Wildlife and nature under pressure</h3><p>From a nearby park to a favourite woodland, changing seasons can affect when plants flower and when animals find food. Some species adapt; others struggle to keep up.</p></div></div>
+                </article>
+                <article class="impact-item">
+                    <div class="impact-photo"><img src="images/students.jpg" alt="Students learning together in a classroom." loading="lazy"><span class="impact-tag">SCHOOL & EVERYDAY LIFE</span></div>
+                    <div class="impact-body"><div class="impact-symbol" aria-hidden="true">⌂</div><div><h3>People, homes and health</h3><p>It can reach your school day too: hot classrooms, flooded streets and stressed water supplies affect everyday life. Safe spaces, health support and local planning help people cope.</p></div></div>
+                </article>
+            </div>
+            <p class="image-credit">Photos are illustrative, not proof that a specific event was caused by climate change. Images: <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Unsplash licence</a>.</p>
+        </section>
+        <section class="ripple-lab" id="ripple-lab" aria-labelledby="ripple-heading">
+            <div class="ripple-heading">
+                <p class="eyebrow">Interactive explorer · try it now</p>
+                <h2 id="ripple-heading">The Climate Ripple Lab</h2>
+                <p>Choose one of the big buttons. Watch all three cards change as you follow a climate clue from cause to impact to action.</p>
+            </div>
+            <figure class="ripple-weather-scene" id="ripple-weather-scene" data-weather="heat">
+                <img id="ripple-weather-image" src="images/heat.jpg" alt="A road through a sunlit, dry rocky landscape.">
+                <figcaption><span class="scene-kicker">PICTURE THIS</span><strong id="ripple-scene-title">A really hot school day</strong><span id="ripple-scene-copy">Heat can make getting to school, learning and spending time outside harder.</span></figcaption>
+            </figure>
+            <div class="ripple-controls" role="group" aria-label="Choose a climate clue" hidden>
+                <button class="ripple-choice is-selected" type="button" data-scenario="heat" data-label="hotter days" aria-pressed="true"><span aria-hidden="true">☀</span><strong>Hotter days</strong><small>Explore heatwaves</small></button>
+                <button class="ripple-choice" type="button" data-scenario="rain" data-label="heavier rain" aria-pressed="false"><span aria-hidden="true">☂</span><strong>Heavier rain</strong><small>Explore flood risk</small></button>
+                <button class="ripple-choice" type="button" data-scenario="sea" data-label="rising seas" aria-pressed="false"><span aria-hidden="true">〰</span><strong>Rising seas</strong><small>Explore coastal change</small></button>
+            </div>
+            <p class="ripple-instruction">Tap, click or use your keyboard to choose a climate clue. The cards below will update.</p>
+            <p class="ripple-feedback" id="ripple-feedback" aria-live="polite">You're exploring hotter days.</p>
+            <noscript><p class="ripple-noscript">The clue-picker needs JavaScript, but the example below still works as a quick read.</p></noscript>
+            <ol class="ripple-steps" id="ripple-result" aria-live="polite" aria-atomic="true">
+                <li class="ripple-step"><span>1 · The clue</span><h3 id="ripple-title-1">More very hot days</h3><p id="ripple-copy-1">Human-caused warming makes heatwaves more frequent and intense in many places.</p></li>
+                <li class="ripple-step"><span>2 · The ripple</span><h3 id="ripple-title-2">People and nature feel the heat</h3><p id="ripple-copy-2">Heat can affect health, wildlife, and how much energy buildings need to stay cool.</p></li>
+                <li class="ripple-step"><span>3 · What can help?</span><h3 id="ripple-title-3">Make hot places safer</h3><p id="ripple-copy-3">Shade, green spaces, cool rooms, and heat plans can all help reduce harm.</p></li>
+            </ol>
+            <p class="ripple-note">This is a simple example, not a forecast. Local conditions and preparation make a difference.</p>
+        </section>
+        <section class="student-glossary" aria-labelledby="glossary-heading">
+            <div class="section-heading"><p class="eyebrow">No jargon zone</p><h2 id="glossary-heading">A couple of words, explained.</h2><p>Open a question if you want a quick explanation. You can close it again whenever you're ready.</p></div>
+            <div class="learn-details">
+                <details class="learn-detail"><summary>Weather vs climate: what's the difference?</summary><p><strong>Weather</strong> is what's happening outside today or this week. <strong>Climate</strong> is the usual pattern over many years. One cold day is weather; it doesn't tell us whether the planet's long-term climate is warming.</p></details>
+                <details class="learn-detail"><summary>Does climate change cause every storm?</summary><p>No. Storms have lots of causes. Climate change can make some kinds of extreme weather more likely or intense, but scientists look at the evidence before linking a particular event to climate change.</p></details>
+                <details class="learn-detail"><summary>What's the difference between cutting emissions and adapting?</summary><p><strong>Cutting emissions</strong> means reducing the gases that warm the planet. <strong>Adapting</strong> means getting ready for changes that are already happening, like adding shade to keep a school playground cooler.</p></details>
+            </div>
+        </section>
+        <section class="section-block uk-section" id="uk-climate" aria-labelledby="uk-climate-heading">
+            <div class="section-heading"><p class="eyebrow">Closer to home</p><h2 id="uk-climate-heading">And here in the UK?</h2><p>Yep, our weather will still be famously changeable. But the overall patterns are shifting too.</p></div>
+            <div class="detail-grid">
+                <article class="detail-card"><span class="card-number">01 / SEASONS</span><h3>Hotter summers, milder winters</h3><p>Met Office projections show warmer, wetter winters and hotter, drier summers overall. What that looks like can vary depending on where you live.</p></article>
+                <article class="detail-card"><span class="card-number">02 / RAIN</span><h3>Heavier downpours</h3><p>Some heavy rain can become more intense, which can raise flood risk. The land, drains and buildings in an area also make a difference.</p></article>
+                <article class="detail-card"><span class="card-number">03 / COASTS</span><h3>Changing coastlines</h3><p>Rising sea levels add long-term pressure to some coastal places. Planning ahead and flood defences can help communities reduce the risk.</p></article>
+            </div>
+            <p class="uk-source">Want to dig deeper? Check out the <a href="https://www.metoffice.gov.uk/weather/climate-change/climate-change-in-the-uk" target="_blank" rel="noopener noreferrer">Met Office's guide to climate change in the UK <span aria-hidden="true">↗</span></a>.</p>
+        </section>
+        <section class="check-in" id="check-yourself" aria-labelledby="check-heading">
+            <div class="check-in-heading"><p class="eyebrow">Your turn</p><h2 id="check-heading">Quick check: did it click?</h2><p>Have a guess before opening an answer. Getting one wrong is totally fine—that's how learning works.</p></div>
+            <div class="learn-details">
+                <details class="learn-detail"><summary>If it snows tomorrow, does that mean global warming has stopped?</summary><p><strong>Nope.</strong> Snow tomorrow is weather. Climate is the pattern over many years, so one chilly day doesn't undo a long-term warming trend.</p></details>
+                <details class="learn-detail"><summary>Why can the same heatwave affect two people differently?</summary><p>People have different homes, health needs and access to support. That's one reason climate impacts can be unfair, and why looking after communities matters.</p></details>
+                <details class="learn-detail"><summary>Name one thing people can do about climate impacts.</summary><p>There are lots of answers: cut the pollution that drives warming, plant shade around hot places, prepare for floods, or make sure people can get help during heatwaves.</p></details>
+            </div>
+        </section>
+        <section class="source-shelf" aria-labelledby="sources-heading">
+            <div><p class="eyebrow">Want to go deeper?</p><h2 id="sources-heading">Good places to check the science.</h2><p>This page is a starting point. These organisations share research and explain how scientists know what they know.</p></div>
+            <div class="source-links">
+                <a href="https://www.ipcc.ch/" target="_blank" rel="noopener noreferrer"><strong>IPCC</strong><span>Global climate assessments, reviewed by scientists.</span><b>Visit IPCC ↗</b></a>
+                <a href="https://www.metoffice.gov.uk/weather/climate-change/climate-change-in-the-uk" target="_blank" rel="noopener noreferrer"><strong>Met Office</strong><span>UK climate information and projections.</span><b>Explore UK climate ↗</b></a>
+            </div>
+        </section>
+        <section class="next-steps" aria-labelledby="next-steps-heading">
+            <p class="eyebrow">Nice work—you made it!</p><h2 id="next-steps-heading">Where do you want to go next?</h2>
+            <div class="next-links">
+                <a href="Causes.html"><span>Still wondering why it's happening?</span><strong>Explore the causes <span aria-hidden="true">←</span></strong></a>
+                <a href="Interactive Components.html"><span>Want a low-pressure recap?</span><strong>Try the quick quiz <span aria-hidden="true">↗</span></strong></a>
+                <a href="Solutions.html"><span>Ready for some hopeful ideas?</span><strong>See what can help <span aria-hidden="true">→</span></strong></a>
+            </div>
+            <p class="future-note">The future isn't already decided. Cutting emissions and getting ready for changes can both make a difference.</p>
+        </section>
+    </main>
+    <footer class="site-footer"><a class="brand footer-brand" href="Home page.html"><span class="brand-mark">T<span>&</span>G</span><span>Think <em>and</em> Grow</span></a><p>Learn about our changing climate. Imagine what comes next.</p><span class="footer-small">A learning project for ages 14–18</span></footer>
+    <script>
+        (function () {
+            const impacts = Array.from(document.querySelectorAll(".impact-item"));
+            const reduceMotionPreference = window.matchMedia ? window.matchMedia("(prefers-reduced-motion: reduce)") : { matches: false };
+            const reduceMotionToggle = document.querySelector("#reduced-motion-toggle");
+            const largerTextToggle = document.querySelector("#larger-text-toggle");
+            const highContrastToggle = document.querySelector("#high-contrast-toggle");
+
+            function shouldReduceMotion() {
+                return reduceMotionPreference.matches || Boolean(reduceMotionToggle && reduceMotionToggle.checked);
+            }
+
+            if (largerTextToggle) {
+                largerTextToggle.addEventListener("change", function () {
+                    document.body.classList.toggle("accessibility-large-text", largerTextToggle.checked);
+                });
+            }
+            if (highContrastToggle) {
+                highContrastToggle.addEventListener("change", function () {
+                    document.body.classList.toggle("accessibility-high-contrast", highContrastToggle.checked);
+                });
+            }
+            if (reduceMotionToggle) {
+                reduceMotionToggle.checked = reduceMotionPreference.matches;
+                document.body.classList.toggle("accessibility-reduced-motion", shouldReduceMotion());
+                reduceMotionToggle.addEventListener("change", function () {
+                    document.body.classList.toggle("accessibility-reduced-motion", shouldReduceMotion());
+                });
+            }
+
+            const facts = [
+                "A warmer atmosphere can hold more moisture, which can fuel heavier downpours in some conditions. Not every storm is caused by climate change.",
+                "The ocean absorbs most of the extra heat in the climate system. As seawater warms, it expands and contributes to rising sea levels.",
+                "When seasons shift, flowering plants and the wildlife that depend on them can fall out of sync.",
+                "The same climate hazard can affect people differently. Access to safe homes, healthcare, and support can make recovery easier."
+            ];
+            const dailyFacts = [
+                { topic: "OCEANS", text: "The ocean has absorbed more than 90% of the extra heat building up in the climate system.", source: "IPCC climate science", url: "https://www.ipcc.ch/" },
+                { topic: "GLOBAL TEMPERATURE", text: "The planet was about 1.1°C warmer in 2011–2020 than in 1850–1900. That's a global average, not the change in every place.", source: "IPCC climate science", url: "https://www.ipcc.ch/" },
+                { topic: "SEA LEVEL", text: "Global average sea level rose by about 20 cm between 1901 and 2018.", source: "IPCC climate science", url: "https://www.ipcc.ch/" },
+                { topic: "PEOPLE", text: "Human influence has warmed the atmosphere, the ocean, and the land.", source: "IPCC climate science", url: "https://www.ipcc.ch/" },
+                { topic: "THE UK", text: "UK projections point to warmer, wetter winters and hotter, drier summers overall. Local changes can vary.", source: "Met Office: climate change in the UK", url: "https://www.metoffice.gov.uk/weather/climate-change/climate-change-in-the-uk" },
+                { topic: "THE FUTURE", text: "Every bit of warming we can avoid helps limit future climate risks. Cutting emissions still makes a difference.", source: "IPCC climate science", url: "https://www.ipcc.ch/" },
+                { topic: "WEATHER & CLIMATE", text: "A cold day is weather. Climate is the pattern over many years, so one chilly day doesn't cancel a warming trend.", source: "IPCC climate science", url: "https://www.ipcc.ch/" }
+            ];
+
+            const dailyFactActions = document.querySelector("#daily-fact-actions");
+            if (dailyFactActions) {
+                const today = new Date();
+                const dayNumber = Math.floor(Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()) / 86400000);
+                const todayIndex = dayNumber % dailyFacts.length;
+                let currentFactIndex = todayIndex;
+                const factDate = document.querySelector("#daily-fact-date");
+                const factText = document.querySelector("#daily-fact-text");
+                const factSource = document.querySelector("#daily-fact-source");
+                const factCount = document.querySelector("#daily-fact-count");
+                const nextFactButton = document.querySelector("#next-fact");
+                const todayFactButton = document.querySelector("#today-fact");
+
+                function showDailyFact(index) {
+                    const fact = dailyFacts[index];
+                    document.querySelector("#daily-fact-heading").textContent = currentFactIndex === todayIndex ? "Your climate fact for today" : "Another climate fact";
+                    factDate.textContent = new Intl.DateTimeFormat("en-GB", { dateStyle: "full" }).format(today);
+                    factText.textContent = fact.text;
+                    factSource.textContent = fact.source;
+                    factSource.href = fact.url;
+                    factCount.textContent = (currentFactIndex === todayIndex ? "Today's pick" : "Extra fact") + " · " + (index + 1) + " of " + dailyFacts.length;
+                    todayFactButton.hidden = currentFactIndex === todayIndex;
+                }
+
+                dailyFactActions.hidden = false;
+                showDailyFact(currentFactIndex);
+                nextFactButton.addEventListener("click", function () {
+                    currentFactIndex = (currentFactIndex + 1) % dailyFacts.length;
+                    showDailyFact(currentFactIndex);
+                });
+                todayFactButton.addEventListener("click", function () {
+                    currentFactIndex = todayIndex;
+                    showDailyFact(currentFactIndex);
+                });
+            }
+
+            impacts.forEach(function (impact, index) {
+                const button = document.createElement("button");
+                const fact = document.createElement("p");
+                const symbol = impact.querySelector(".impact-symbol");
+                const expandedLabel = "Hide this fact";
+                const collapsedLabel = "Show me a quick fact";
+
+                button.className = "impact-fact-toggle";
+                button.type = "button";
+                button.textContent = collapsedLabel;
+                button.setAttribute("aria-expanded", "false");
+                button.setAttribute("aria-controls", "impact-fact-" + (index + 1));
+
+                fact.className = "impact-fact";
+                fact.id = "impact-fact-" + (index + 1);
+                fact.textContent = facts[index];
+                fact.hidden = true;
+
+                button.addEventListener("click", function () {
+                    const expanded = button.getAttribute("aria-expanded") !== "true";
+                    button.setAttribute("aria-expanded", String(expanded));
+                    button.textContent = expanded ? expandedLabel : collapsedLabel;
+                    fact.hidden = !expanded;
+                    if (expanded && symbol) {
+                        symbol.classList.remove("is-bopping");
+                        void symbol.offsetWidth;
+                        symbol.classList.add("is-bopping");
+                    }
+                });
+
+                impact.append(button, fact);
+                if (symbol) {
+                    symbol.addEventListener("animationend", function () {
+                        symbol.classList.remove("is-bopping");
+                    });
+                }
+            });
+
+            if (!shouldReduceMotion() && "IntersectionObserver" in window) {
+                const observer = new IntersectionObserver(function (entries, currentObserver) {
+                    entries.forEach(function (entry) {
+                        if (entry.isIntersecting) {
+                            entry.target.classList.add("is-visible");
+                            currentObserver.unobserve(entry.target);
+                        }
+                    });
+                }, { threshold: 0.15 });
+
+                impacts.forEach(function (impact) {
+                    impact.classList.add("impact-reveal");
+                    observer.observe(impact);
+                });
+            }
+
+            const rippleControls = document.querySelector(".ripple-controls");
+            const rippleResult = document.querySelector("#ripple-result");
+            const rippleFeedback = document.querySelector("#ripple-feedback");
+            const rippleScene = document.querySelector("#ripple-weather-scene");
+            const rippleSceneImage = document.querySelector("#ripple-weather-image");
+            const rippleSceneTitle = document.querySelector("#ripple-scene-title");
+            const rippleSceneCopy = document.querySelector("#ripple-scene-copy");
+            const rippleScenarios = {
+                heat: {
+                    steps: [
+                        ["More very hot days", "Human-caused warming makes heatwaves more frequent and intense in many places."],
+                        ["People and nature feel the heat", "Heat can affect health, wildlife, and how much energy buildings need to stay cool."],
+                        ["Make hot places safer", "Shade, green spaces, cool rooms, and heat plans can all help reduce harm."]
+                    ],
+                    image: "images/heat.jpg",
+                    alt: "A road through a sunlit, dry rocky landscape.",
+                    title: "A really hot school day",
+                    copy: "Heat can make getting to school, learning and spending time outside harder."
+                },
+                rain: {
+                    steps: [
+                        ["Some downpours get heavier", "A warmer atmosphere can hold more moisture, which can fuel heavier rain in some conditions."],
+                        ["Flood risk can rise", "Heavy rain can overwhelm drains and waterways. The risk depends on the place and its preparation."],
+                        ["Give rain somewhere to go", "Green spaces that soak up water, better drainage, and flood plans can help towns prepare."]
+                    ],
+                    image: "images/city.jpg",
+                    alt: "A busy city street between tall buildings after rain.",
+                    title: "A sudden downpour after school",
+                    copy: "Local drains, streets and flood planning can shape what happens when heavy rain arrives."
+                },
+                sea: {
+                    steps: [
+                        ["Sea levels rise over time", "Warming oceans expand, and melting land ice adds water to the sea."],
+                        ["Coastal flood risk grows", "Higher sea levels can make coastal flooding more likely and more damaging."],
+                        ["Plan for changing coasts", "Flood defences, warnings, and careful planning can help protect coastal communities."]
+                    ],
+                    image: "images/ocean.jpg",
+                    alt: "Gentle waves moving across the open ocean.",
+                    title: "A changing coast",
+                    copy: "Rising seas add long-term pressure to coastal places where people live, work and spend time."
+                }
+            };
+
+            if (rippleControls && rippleResult) {
+                rippleControls.hidden = false;
+                rippleControls.querySelectorAll(".ripple-choice").forEach(function (button) {
+                    button.addEventListener("click", function () {
+                        const scenario = rippleScenarios[button.dataset.scenario];
+
+                        rippleControls.querySelectorAll(".ripple-choice").forEach(function (choice) {
+                            const selected = choice === button;
+                            choice.classList.toggle("is-selected", selected);
+                            choice.setAttribute("aria-pressed", String(selected));
+                        });
+
+                        scenario.steps.forEach(function (step, index) {
+                            document.getElementById("ripple-title-" + (index + 1)).textContent = step[0];
+                            document.getElementById("ripple-copy-" + (index + 1)).textContent = step[1];
+                        });
+                        rippleFeedback.textContent = "You're exploring " + button.dataset.label + ".";
+
+                        if (rippleScene && rippleSceneImage && rippleSceneTitle && rippleSceneCopy) {
+                            rippleScene.dataset.weather = button.dataset.scenario;
+                            rippleSceneImage.src = scenario.image;
+                            rippleSceneImage.alt = scenario.alt;
+                            rippleSceneTitle.textContent = scenario.title;
+                            rippleSceneCopy.textContent = scenario.copy;
+                            if (!shouldReduceMotion()) {
+                                rippleScene.classList.remove("is-transitioning");
+                                void rippleScene.offsetWidth;
+                                rippleScene.classList.add("is-transitioning");
+                            }
+                        }
+
+                        if (!shouldReduceMotion()) {
+                            rippleResult.classList.remove("is-changing");
+                            void rippleResult.offsetWidth;
+                            rippleResult.classList.add("is-changing");
+                        }
+                    });
+                });
+                rippleResult.addEventListener("animationend", function () {
+                    rippleResult.classList.remove("is-changing");
+                });
+                if (rippleScene) {
+                    rippleScene.addEventListener("animationend", function () {
+                        rippleScene.classList.remove("is-transitioning");
+                    });
+                }
+            }
+
+            const readingProgress = document.querySelector("#reading-progress");
+            const readingProgressFill = document.querySelector("#reading-progress-fill");
+            if (readingProgress && readingProgressFill) {
+                let progressFrame = 0;
+                function updateReadingProgress() {
+                    const scrollableHeight = document.documentElement.scrollHeight - window.innerHeight;
+                    const percentage = scrollableHeight <= 0 ? 100 : Math.min(100, Math.round(window.scrollY / scrollableHeight * 100));
+                    readingProgressFill.style.width = percentage + "%";
+                    readingProgress.setAttribute("aria-valuenow", String(percentage));
+                    readingProgress.setAttribute("aria-valuetext", percentage + " percent of this page read");
+                    progressFrame = 0;
+                }
+                function queueProgressUpdate() {
+                    if (!progressFrame) progressFrame = window.requestAnimationFrame(updateReadingProgress);
+                }
+
+                readingProgress.hidden = false;
+                updateReadingProgress();
+                window.addEventListener("scroll", queueProgressUpdate, { passive: true });
+                window.addEventListener("resize", queueProgressUpdate);
+            }
+        }());
+    </script>
+</body>
+</html>

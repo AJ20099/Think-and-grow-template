@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Take a six-question climate quiz and learn a little more with every answer.">
+    <title>Climate quiz | Think and Grow</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+    <header class="site-header">
+        <a class="brand" href="Home page.html" aria-label="Think and Grow home"><span class="brand-mark">T<span>&</span>G</span><span>Think <em>and</em> Grow</span></a>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a href="Home page.html">Home</a><a href="Causes.html">The causes</a><a href="Effects.html">The impacts</a><a href="Solutions.html">What helps</a><a href="Videos.html">Explore</a><a class="active" aria-current="page" href="Interactive Components.html">Quiz</a>
+        </nav>
+    </header>
+    <main id="main-content">
+        <section class="page-hero page-hero-lilac quiz-hero"><div class="page-hero-copy"><p class="eyebrow"><span class="eyebrow-dot"></span> A tiny brain workout</p><h1>Climate<br><span>check-in.</span></h1><p>Six quick questions to check what you know. Pick an answer to see a little explanation—this is for learning, not grades.</p></div><figure class="page-hero-art hero-art-quiz"><img src="images/students.jpg" alt="Students discussing ideas together in a classroom."><figcaption><span>NO GRADES. NO PRESSURE.</span><strong>Just curiosity<br>and good questions.</strong></figcaption></figure></section>
+        <section class="quiz-section">
+            <div class="quiz-top"><div><p class="eyebrow">Your climate quiz</p><h2>Ready when you are.</h2></div><span class="quiz-counter" id="quiz-counter">Question 1 of 6</span></div>
+            <div class="progress-track" aria-label="Quiz progress"><span id="quiz-progress"></span></div>
+            <div id="quiz-content" class="quiz-content" aria-live="polite">
+                <p class="question-number">QUESTION 01</p>
+                <h3 id="question-text"></h3>
+                <div id="answer-list" class="answer-list"></div>
+                <div id="answer-feedback" class="answer-feedback" hidden></div>
+                <button id="next-question" class="button button-dark quiz-next" type="button" hidden>Next question <span aria-hidden="true">→</span></button>
+            </div>
+            <div id="quiz-result" class="quiz-result" hidden aria-live="polite"></div>
+            <noscript><p class="callout callout-peach"><span class="callout-icon" aria-hidden="true">!</span><span>This quiz needs JavaScript enabled. You can still explore all the climate information on the other pages.</span></p></noscript>
+        </section>
+        <section class="quiz-footnote"><p>Want to learn more about an answer? Visit <a href="Causes.html">the causes</a>, <a href="Effects.html">the impacts</a>, or <a href="Solutions.html">what helps</a>.</p></section>
+    </main>
+    <footer class="site-footer"><a class="brand footer-brand" href="Home page.html"><span class="brand-mark">T<span>&</span>G</span><span>Think <em>and</em> Grow</span></a><p>Learn about our changing climate. Imagine what comes next.</p><span class="footer-small">A learning project for ages 14–18</span></footer>
+    <script>
+        (function () {
+            const questions = [
+                { question: "What is the main cause of the warming happening today?", answers: ["Changes in Earth’s orbit", "Human activities that release greenhouse gases", "The Sun getting much hotter"], correct: 1, explanation: "Scientists find that human activities—especially burning coal, oil, and gas—are the main cause of recent global warming." },
+                { question: "What does the natural greenhouse effect do?", answers: ["Keeps some heat in the atmosphere, making Earth livable", "Blocks all sunlight from reaching Earth", "Makes every day the same temperature"], correct: 0, explanation: "Greenhouse gases naturally trap some heat. Life depends on this effect; adding extra gases makes it stronger." },
+                { question: "What is the difference between weather and climate?", answers: ["They mean exactly the same thing", "Weather is a long-term pattern; climate is one day", "Weather is short-term; climate is the pattern over many years"], correct: 2, explanation: "A cold day is weather. Climate describes typical conditions and patterns over a much longer time." },
+                { question: "Which gas is the largest contributor to human-caused warming?", answers: ["Carbon dioxide (CO₂)", "Oxygen", "Helium"], correct: 0, explanation: "Carbon dioxide is the largest contributor, mostly from burning fossil fuels and changing land use." },
+                { question: "Why are climate impacts different from place to place?", answers: ["Local geography, weather patterns, and resources all matter", "Climate change only affects the tropics", "Every place warms by exactly the same amount"], correct: 0, explanation: "Impacts vary across regions, and communities have different levels of exposure and resources to prepare." },
+                { question: "What can help reduce climate change?", answers: ["Only changing personal habits", "A mix of cleaner systems, good policies, and community action", "Waiting for the climate to fix itself"], correct: 1, explanation: "There is no single fix. System-wide emissions cuts, supportive policies, and community action all play important roles." }
+            ];
+            let current = 0;
+            let score = 0;
+            const questionText = document.getElementById("question-text");
+            const answerList = document.getElementById("answer-list");
+            const feedback = document.getElementById("answer-feedback");
+            const nextButton = document.getElementById("next-question");
+            const counter = document.getElementById("quiz-counter");
+            const progress = document.getElementById("quiz-progress");
+            const content = document.getElementById("quiz-content");
+            const result = document.getElementById("quiz-result");
+
+            function showQuestion() {
+                const item = questions[current];
+                counter.textContent = "Question " + (current + 1) + " of " + questions.length;
+                progress.style.width = (current / questions.length * 100) + "%";
+                content.querySelector(".question-number").textContent = "QUESTION " + String(current + 1).padStart(2, "0");
+                questionText.textContent = item.question;
+                answerList.replaceChildren();
+                feedback.hidden = true;
+                nextButton.hidden = true;
+                item.answers.forEach(function (answer, index) {
+                    const button = document.createElement("button");
+                    button.className = "answer-option";
+                    button.type = "button";
+                    button.textContent = answer;
+                    button.addEventListener("click", function () {
+                        Array.from(answerList.children).forEach(function (option) { option.disabled = true; });
+                        const correct = index === item.correct;
+                        if (correct) score++;
+                        button.classList.add(correct ? "answer-correct" : "answer-wrong");
+                        if (!correct) answerList.children[item.correct].classList.add("answer-correct");
+                        feedback.textContent = (correct ? "That’s right! " : "Not quite. ") + item.explanation;
+                        feedback.className = "answer-feedback " + (correct ? "feedback-correct" : "feedback-gentle");
+                        feedback.hidden = false;
+                        nextButton.hidden = false;
+                    });
+                    answerList.appendChild(button);
+                });
+            }
+
+            nextButton.addEventListener("click", function () {
+                current++;
+                if (current < questions.length) {
+                    showQuestion();
+                    return;
+                }
+                content.hidden = true;
+                result.hidden = false;
+                counter.textContent = "Quiz complete";
+                progress.style.width = "100%";
+                const message = score === questions.length ? "Climate whiz!" : score >= 4 ? "Great work!" : "Curiosity is a great start!";
+                result.innerHTML = "<p class='eyebrow'>THAT’S A WRAP</p><div class='result-score'>" + score + "<span> / " + questions.length + "</span></div><h3>" + message + "</h3><p>You’ve taken a step toward understanding a big topic. Keep exploring, ask questions, and share what you learn.</p><button class='button button-dark' id='restart-quiz' type='button'>Try again <span aria-hidden='true'>↻</span></button>";
+                document.getElementById("restart-quiz").addEventListener("click", function () {
+                    current = 0;
+                    score = 0;
+                    content.hidden = false;
+                    result.hidden = true;
+                    showQuestion();
+                });
+            });
+            showQuestion();
+        }());
+    </script>
+</body>
+</html>
